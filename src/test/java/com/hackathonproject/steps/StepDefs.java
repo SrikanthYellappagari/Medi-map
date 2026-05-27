@@ -35,7 +35,7 @@ public class StepDefs {
     public void searchHospital(String location, String service) throws InterruptedException {
         log.info("Searching for service: {} in location: {}", service, location);
         HomePage home = new HomePage(BaseTest.getDriver());
-        home.searchLocation(location);  // now a no-op, URL handled in searchService
+//        home.searchLocation(location);  // now a no-op, URL handled in searchService
         home.searchService(service);
         try {
             ScreenshotUtil.takeScreenshot(BaseTest.getDriver(), "1_search_result");

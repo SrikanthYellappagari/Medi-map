@@ -24,10 +24,10 @@ public class HomePage {
         this.actions = new Actions(driver);
     }
 
-    // Directly navigates to Bangalore hospitals — no dropdown interaction
+/*    // Directly navigates to Bangalore hospitals — no dropdown interaction
     public void searchLocation(String location) {
         // location handled together in searchService via direct URL
-    }
+    }*/
 
     public void searchService(String service) {
         // Navigate directly to the search results URL — works in both Chrome and Edge

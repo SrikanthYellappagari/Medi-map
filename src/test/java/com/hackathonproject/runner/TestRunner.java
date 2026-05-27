@@ -23,12 +23,14 @@ public class TestRunner extends AbstractTestNGCucumberTests {
     private static final ThreadLocal<String> browserName = new ThreadLocal<>();
 
     public static String getBrowserName() {
+
         return browserName.get();
     }
 
     @BeforeClass
     @Parameters("browser")
     public void setBrowser(@Optional("chrome") String browser) {
+
         browserName.set(browser);
     }
 
